@@ -1,0 +1,43 @@
+- [x] Phase 1: Project Scaffolding & Configuration
+    - [x] Initialize Vite + React project
+    - [x] Install dependencies
+    - [x] Configure Tailwind CSS & PostCSS
+    - [x] Setup folder structure
+- [x] Phase 2: Core Infrastructure
+    - [x] API Service (Axios)
+    - [x] Auth & Theme Contexts
+    - [x] Custom Hooks (Refresh, Timer, Notifications)
+    - [x] Utils & Helpers
+- [x] Phase 3: Global Layout & Common Components
+    - [x] Sidebar & Navbar
+    - [x] Protected Routes
+    - [x] Modals & Badges
+    - [x] Calendar View
+- [x] Phase 4: Auth Flow
+    - [x] Login & Register pages
+    - [x] Waiting Room
+- [x] Phase 5: Admin Module
+    - [x] Admin Dashboard
+    - [x] All Visits & All Users
+    - [x] Pending Users Management
+    - [x] Reports & Analytics
+    - [x] Admin Calendar
+- [x] Phase 6: Employee Module
+    - [x] Employee Dashboard
+    - [x] Pending Visitors
+    - [x] Visit History
+    - [x] Employee Calendar
+- [x] Phase 7: Security Module
+    - [x] Security Dashboard
+    - [x] Visitors List
+    - [x] Active Visits
+    - [x] Check-In/Out (QR Scanner)
+    - [x] Security Calendar
+- [x] Phase 8: Visitor Module
+    - [x] Visitor Dashboard
+    - [x] Request Visit (Form + Host Selection)
+    - [x] My Visits (QR Code Access)
+- [x] Phase 9: Verification & Polish
+    - [x] Final Route Check
+    - [x] UI Polish (Loader & Notifications)
+    - [x] Layout Verification
